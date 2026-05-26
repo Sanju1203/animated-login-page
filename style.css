@@ -1,0 +1,293 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  overflow:hidden;
+  position:relative;
+}
+
+/* Container */
+
+.container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  z-index:10;
+}
+
+/* Login Form */
+
+.login-form{
+  width:350px;
+  padding:40px;
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.1);
+
+  backdrop-filter:blur(15px);
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.3),
+    0 0 20px rgba(56,189,248,0.3);
+
+  color:white;
+
+  animation:fadeIn 1s ease;
+}
+
+/* Heading */
+
+.login-form h1{
+  text-align:center;
+  margin-bottom:35px;
+  font-size:32px;
+  font-weight:600;
+}
+
+/* Input Box */
+
+.input-box{
+  position:relative;
+  margin-bottom:30px;
+}
+
+/* Icons */
+
+.input-box i{
+  position:absolute;
+  left:15px;
+  top:14px;
+  color:#38bdf8;
+  font-size:16px;
+}
+
+/* Inputs */
+
+.input-box input{
+  width:100%;
+  padding:14px 14px 14px 45px;
+
+  border:none;
+  outline:none;
+
+  border-radius:10px;
+
+  background:rgba(255,255,255,0.15);
+
+  color:white;
+  font-size:16px;
+
+  transition:0.3s;
+}
+
+/* Input Focus */
+
+.input-box input:focus{
+  background:rgba(255,255,255,0.25);
+  box-shadow:0 0 10px rgba(56,189,248,0.5);
+}
+
+/* Labels */
+
+.input-box label{
+  position:absolute;
+
+  left:45px;
+  top:14px;
+
+  color:#ddd;
+
+  pointer-events:none;
+
+  transition:0.3s;
+}
+
+/* Floating Label */
+
+.input-box input:focus + label,
+.input-box input:valid + label{
+
+  top:-10px;
+  left:40px;
+
+  font-size:12px;
+
+  color:#38bdf8;
+
+  background:#0f172a;
+
+  padding:0 5px;
+
+  border-radius:5px;
+}
+
+/* Button */
+
+button{
+  width:100%;
+  padding:14px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#38bdf8;
+
+  color:white;
+
+  font-size:16px;
+  font-weight:500;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  box-shadow:0 0 15px #38bdf8;
+}
+
+/* Button Hover */
+
+button:hover{
+  background:#0ea5e9;
+
+  transform:scale(1.03);
+
+  box-shadow:0 0 30px #38bdf8;
+}
+
+/* Paragraph */
+
+p{
+  text-align:center;
+  margin-top:20px;
+  font-size:14px;
+  color:#ddd;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+p:hover{
+  color:#38bdf8;
+}
+
+/* Background Circles */
+
+.circle{
+  position:absolute;
+  border-radius:50%;
+
+  background:rgba(56,189,248,0.15);
+
+  animation:float 6s infinite ease-in-out;
+}
+
+/* Circle 1 */
+
+.circle1{
+  width:250px;
+  height:250px;
+
+  top:10%;
+  left:10%;
+}
+
+/* Circle 2 */
+
+.circle2{
+  width:200px;
+  height:200px;
+
+  bottom:10%;
+  right:10%;
+
+  animation-delay:2s;
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-20px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+/* Fade Animation */
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+  .login-form{
+    width:90%;
+    padding:30px;
+  }
+
+  .login-form h1{
+    font-size:28px;
+  }
+
+  .circle1{
+    width:180px;
+    height:180px;
+  }
+
+  .circle2{
+    width:150px;
+    height:150px;
+  }
+
+}
+
+@media(max-width:480px){
+
+  .login-form{
+    padding:25px;
+  }
+
+  .login-form h1{
+    font-size:24px;
+  }
+
+  .input-box input{
+    font-size:14px;
+  }
+
+  button{
+    font-size:14px;
+  }
+
+}
